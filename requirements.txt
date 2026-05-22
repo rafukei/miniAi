@@ -1,0 +1,5 @@
+agentscope
+openai
+dashscope
+python-dotenv
+PyYAML
